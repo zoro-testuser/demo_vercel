@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kawasaki - Let the Good Times Roll | Official Motorcycle Showcase</title>
+    <meta name="description" content="Explore the latest Kawasaki motorcycles. From the legendary Ninja H2R to the versatile Versys 650. Discover supercharged performance, cutting-edge technology, and unmatched engineering.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">KAWASAKI</div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+            <div class="loader-text">LOADING EXPERIENCE</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo">
+                <span class="logo-k">K</span>AWASAKI
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#models" class="nav-link" data-section="models">Models</a>
+                <a href="#technology" class="nav-link" data-section="technology">Technology</a>
+                <a href="#heritage" class="nav-link" data-section="heritage">Heritage</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="images/hero-bg.png" alt="Kawasaki Motorcycle" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-line"></span>
+                <span class="badge-text">2026 COLLECTION</span>
+                <span class="badge-line"></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line" data-delay="0">LET THE</span>
+                <span class="title-line highlight" data-delay="200">GOOD TIMES</span>
+                <span class="title-line" data-delay="400">ROLL</span>
+            </h1>
+            <p class="hero-subtitle">Experience the pinnacle of motorcycle engineering. Supercharged performance meets cutting-edge design in every Kawasaki machine.</p>
+            <div class="hero-actions">
+                <a href="#models" class="btn btn-primary" id="explore-btn">
+                    <span class="btn-text">Explore Models</span>
+                    <span class="btn-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </span>
+                </a>
+                <a href="#technology" class="btn btn-ghost">
+                    <span class="btn-text">Our Technology</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="326">0</span>
+                    <span class="stat-label">MAX HP</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="400">0</span>
+                    <span class="stat-label">TOP SPEED KM/H</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="1998">0</span>
+                    <span class="stat-label">CC ENGINE</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <span class="scroll-text">SCROLL</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Models Section -->
+    <section id="models" class="models-section">
+        <div class="section-header">
+            <span class="section-tag">// LINEUP</span>
+            <h2 class="section-title">2026 <span class="highlight">Models</span></h2>
+            <p class="section-desc">From track-dominating supersports to urban streetfighters. Find the machine that matches your spirit.</p>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="model-filters">
+            <button class="filter-btn active" data-filter="all">All Models</button>
+            <button class="filter-btn" data-filter="supersport">Supersport</button>
+            <button class="filter-btn" data-filter="naked">Naked</button>
+            <button class="filter-btn" data-filter="adventure">Adventure</button>
+        </div>
+
+        <!-- Models Grid -->
+        <div class="models-grid" id="models-grid">
+            <!-- Ninja H2R -->
+            <div class="model-card" data-category="supersport" id="card-h2r">
+                <div class="card-glow"></div>
+                <div class="card-image">
+                    <img src="images/ninja-h2r.png" alt="Kawasaki Ninja H2R" loading="lazy">
+                    <div class="card-badge">SUPERCHARGED</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">SUPERSPORT</div>
+                    <h3 class="card-title">Ninja H2R</h3>
+                    <p class="card-desc">The ultimate expression of Kawasaki engineering. Track-only supercharged hypersport.</p>
+                    <div class="card-specs">
+                        <div class="spec">
+                            <span class="spec-value">326</span>
+                            <span class="spec-label">HP</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">998</span>
+                            <span class="spec-label">CC</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">216</span>
+                            <span class="spec-label">KG</span>
+                        </div>
+                    </div>
+                    <div class="card-price">
+                        <span class="price-label">Starting at</span>
+                        <span class="price-value">$55,000</span>
+                    </div>
+                    <button class="card-btn" data-bike="h2r">
+                        <span>View Details</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Ninja ZX-10R -->
+            <div class="model-card" data-category="supersport" id="card-zx10r">
+                <div class="card-glow"></div>
+                <div class="card-image">
+                    <img src="images/ninja-zx10r.png" alt="Kawasaki Ninja ZX-10R" loading="lazy">
+                    <div class="card-badge">RACE READY</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">SUPERSPORT</div>
+                    <h3 class="card-title">Ninja ZX-10R</h3>
+                    <p class="card-desc">Born from the racetrack. Six-time WorldSBK champion with unmatched precision.</p>
+                    <div class="card-specs">
+                        <div class="spec">
+                            <span class="spec-value">203</span>
+                            <span class="spec-label">HP</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">998</span>
+                            <span class="spec-label">CC</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">207</span>
+                            <span class="spec-label">KG</span>
+                        </div>
+                    </div>
+                    <div class="card-price">
+                        <span class="price-label">Starting at</span>
+                        <span class="price-value">$17,399</span>
+                    </div>
+                    <button class="card-btn" data-bike="zx10r">
+                        <span>View Details</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Z H2 -->
+            <div class="model-card" data-category="naked" id="card-zh2">
+                <div class="card-glow"></div>
+                <div class="card-image">
+                    <img src="images/z-h2.png" alt="Kawasaki Z H2" loading="lazy">
+                    <div class="card-badge">SUPERCHARGED</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">NAKED</div>
+                    <h3 class="card-title">Z H2</h3>
+                    <p class="card-desc">Supercharged naked fury. Raw power meets aggressive streetfighter design.</p>
+                    <div class="card-specs">
+                        <div class="spec">
+                            <span class="spec-value">200</span>
+                            <span class="spec-label">HP</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">998</span>
+                            <span class="spec-label">CC</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">239</span>
+                            <span class="spec-label">KG</span>
+                        </div>
+                    </div>
+                    <div class="card-price">
+                        <span class="price-label">Starting at</span>
+                        <span class="price-value">$15,399</span>
+                    </div>
+                    <button class="card-btn" data-bike="zh2">
+                        <span>View Details</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Z900 -->
+            <div class="model-card" data-category="naked" id="card-z900">
+                <div class="card-glow"></div>
+                <div class="card-image">
+                    <img src="images/z900.png" alt="Kawasaki Z900" loading="lazy">
+                    <div class="card-badge">BEST SELLER</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">NAKED</div>
+                    <h3 class="card-title">Z900</h3>
+                    <p class="card-desc">The ultimate supernaked. Agile, powerful, and designed to dominate the streets.</p>
+                    <div class="card-specs">
+                        <div class="spec">
+                            <span class="spec-value">125</span>
+                            <span class="spec-label">HP</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">948</span>
+                            <span class="spec-label">CC</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">210</span>
+                            <span class="spec-label">KG</span>
+                        </div>
+                    </div>
+                    <div class="card-price">
+                        <span class="price-label">Starting at</span>
+                        <span class="price-value">$9,299</span>
+                    </div>
+                    <button class="card-btn" data-bike="z900">
+                        <span>View Details</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Versys 650 -->
+            <div class="model-card" data-category="adventure" id="card-versys">
+                <div class="card-glow"></div>
+                <div class="card-image">
+                    <img src="images/versys-650.png" alt="Kawasaki Versys 650" loading="lazy">
+                    <div class="card-badge">ADVENTURE</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-category">ADVENTURE</div>
+                    <h3 class="card-title">Versys 650</h3>
+                    <p class="card-desc">Versatile adventure tourer. Conquer any road with comfort and confidence.</p>
+                    <div class="card-specs">
+                        <div class="spec">
+                            <span class="spec-value">69</span>
+                            <span class="spec-label">HP</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">649</span>
+                            <span class="spec-label">CC</span>
+                        </div>
+                        <div class="spec">
+                            <span class="spec-value">218</span>
+                            <span class="spec-label">KG</span>
+                        </div>
+                    </div>
+                    <div class="card-price">
+                        <span class="price-label">Starting at</span>
+                        <span class="price-value">$8,499</span>
+                    </div>
+                    <button class="card-btn" data-bike="versys">
+                        <span>View Details</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="tech-section">
+        <div class="tech-bg-pattern"></div>
+        <div class="section-header">
+            <span class="section-tag">// INNOVATION</span>
+            <h2 class="section-title">Advanced <span class="highlight">Technology</span></h2>
+            <p class="section-desc">Pioneering innovation that pushes the boundaries of what's possible on two wheels.</p>
+        </div>
+
+        <div class="tech-grid">
+            <div class="tech-card" id="tech-supercharged">
+                <div class="tech-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="32" cy="32" r="28"/>
+                        <path d="M32 8v48M8 32h48M18 18l28 28M46 18L18 46"/>
+                        <circle cx="32" cy="32" r="12"/>
+                    </svg>
+                </div>
+                <h3>Supercharger Technology</h3>
+                <p>Kawasaki's balanced supercharger delivers massive low-to-mid range torque with a compact, efficient design unique in the motorcycle world.</p>
+                <div class="tech-stat">
+                    <span class="tech-stat-value">1.72x</span>
+                    <span class="tech-stat-label">Boost Ratio</span>
+                </div>
+            </div>
+
+            <div class="tech-card" id="tech-electronics">
+                <div class="tech-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="8" y="16" width="48" height="32" rx="4"/>
+                        <path d="M20 48v8M44 48v8M16 32h8l4-8 4 16 4-8h12"/>
+                    </svg>
+                </div>
+                <h3>KCMF Electronics</h3>
+                <p>Kawasaki Cornering Management Function integrates IMU data for real-time traction control, ABS, and launch control in any lean angle.</p>
+                <div class="tech-stat">
+                    <span class="tech-stat-value">6-Axis</span>
+                    <span class="tech-stat-label">IMU Sensor</span>
+                </div>
+            </div>
+
+            <div class="tech-card" id="tech-frame">
+                <div class="tech-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <polygon points="32,4 60,20 60,44 32,60 4,44 4,20"/>
+                        <polygon points="32,16 48,26 48,38 32,48 16,38 16,26"/>
+                        <line x1="32" y1="4" x2="32" y2="16"/>
+                        <line x1="60" y1="20" x2="48" y2="26"/>
+                        <line x1="60" y1="44" x2="48" y2="38"/>
+                        <line x1="32" y1="60" x2="32" y2="48"/>
+                        <line x1="4" y1="44" x2="16" y2="38"/>
+                        <line x1="4" y1="20" x2="16" y2="26"/>
+                    </svg>
+                </div>
+                <h3>Trellis Frame Design</h3>
+                <p>High-tensile steel trellis frame engineered for optimal rigidity balance — stiff for stability, compliant for feedback.</p>
+                <div class="tech-stat">
+                    <span class="tech-stat-value">23.5°</span>
+                    <span class="tech-stat-label">Rake Angle</span>
+                </div>
+            </div>
+
+            <div class="tech-card" id="tech-aero">
+                <div class="tech-icon">
+                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M4 32C4 32 20 8 48 8c8 0 12 4 12 12C60 44 36 60 36 60"/>
+                        <path d="M12 40c0 0 12-16 32-16"/>
+                        <path d="M20 48c0 0 8-12 24-12"/>
+                    </svg>
+                </div>
+                <h3>Aerodynamic Wings</h3>
+                <p>Integrated winglets generate 17kg of downforce at 300km/h, improving stability and reducing wheelie tendency under hard acceleration.</p>
+                <div class="tech-stat">
+                    <span class="tech-stat-value">17kg</span>
+                    <span class="tech-stat-label">Downforce</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heritage / Timeline Section -->
+    <section id="heritage" class="heritage-section">
+        <div class="section-header">
+            <span class="section-tag">// LEGACY</span>
+            <h2 class="section-title">Racing <span class="highlight">Heritage</span></h2>
+            <p class="section-desc">Decades of dominance on the world's most challenging racetracks.</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-line"></div>
+            <div class="timeline-item" data-year="1969">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">1969</span>
+                    <h3>The First Ninja</h3>
+                    <p>Kawasaki debuts the legendary H1 Mach III, establishing the brand as the speed king of the motorcycle world.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-year="1984">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">1984</span>
+                    <h3>GPZ900R Revolution</h3>
+                    <p>The original Ninja — the GPZ900R — redefines sportbike performance and becomes a cultural icon.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-year="2004">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">2004</span>
+                    <h3>ZX-10R Dominance</h3>
+                    <p>The Ninja ZX-10R arrives and begins its reign in World Superbike Championship racing.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-year="2015">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">2015</span>
+                    <h3>H2R Supercharged Era</h3>
+                    <p>Kawasaki shatters boundaries with the Ninja H2R — the world's first supercharged production motorcycle.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-year="2026">
+                <div class="timeline-dot active"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">2026</span>
+                    <h3>The Future Is Now</h3>
+                    <p>Hybrid powertrains, AI-assisted riding, and next-gen aerodynamics define the new era of Kawasaki performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-bg-grid"></div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <span class="section-tag">// GET IN TOUCH</span>
+                <h2 class="section-title">Ready to <span class="highlight">Ride?</span></h2>
+                <p class="contact-desc">Find your nearest Kawasaki dealer and schedule a test ride. Experience the thrill first-hand.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <div>
+                            <span class="contact-label">Headquarters</span>
+                            <span class="contact-value">Kobe, Hyogo, Japan</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 5.16 12.86a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <div>
+                            <span class="contact-label">Sales Enquiry</span>
+                            <span class="contact-value">+1 (800) 661-RIDE</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">info@kawasaki.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="form-name" required placeholder=" ">
+                        <label for="form-name">Full Name</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="form-email" required placeholder=" ">
+                        <label for="form-email">Email Address</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <select id="form-model" required>
+                            <option value="" disabled selected>Select a Model</option>
+                            <option value="h2r">Ninja H2R</option>
+                            <option value="zx10r">Ninja ZX-10R</option>
+                            <option value="zh2">Z H2</option>
+                            <option value="z900">Z900</option>
+                            <option value="versys">Versys 650</option>
+                        </select>
+                        <label for="form-model">Interested Model</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="form-message" rows="4" required placeholder=" "></textarea>
+                        <label for="form-message">Message</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                        <span class="btn-text">Schedule Test Ride</span>
+                        <span class="btn-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo"><span class="logo-k">K</span>AWASAKI</span>
+                    <p class="footer-tagline">Let the Good Times Roll</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                <circle cx="12" cy="12" r="5"/>
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.94 2C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+                                <polygon points="9.75,15.02 15.5,12 9.75,8.98" fill="currentColor" stroke="none"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Models</h4>
+                    <a href="#">Ninja Series</a>
+                    <a href="#">Z Series</a>
+                    <a href="#">Versys Series</a>
+                    <a href="#">KLR Series</a>
+                    <a href="#">W Series</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press</a>
+                    <a href="#">Racing</a>
+                    <a href="#">Sustainability</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Support</h4>
+                    <a href="#">Find a Dealer</a>
+                    <a href="#">Service & Parts</a>
+                    <a href="#">Warranty</a>
+                    <a href="#">Recalls</a>
+                    <a href="#">Owner's Manual</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kawasaki Motors. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bike Detail Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal" id="bike-modal">
+            <button class="modal-close" id="modal-close">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            <div class="modal-content">
+                <div class="modal-image" id="modal-image"></div>
+                <div class="modal-info" id="modal-info"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
